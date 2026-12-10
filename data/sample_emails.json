@@ -1,0 +1,392 @@
+[
+  {
+    "id": "sample_001",
+    "sender": "OO기관1 <m1@example.com>",
+    "subject": "[안내 1] 교육 및 업무 메일 1",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 1번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "긴급",
+      "category": "강의·교육",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_002",
+    "sender": "OO기관2 <m2@example.com>",
+    "subject": "[안내 2] 교육 및 업무 메일 2",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 2번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "긴급",
+      "category": "사업·계약",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_003",
+    "sender": "OO기관3 <m3@example.com>",
+    "subject": "[안내 3] 교육 및 업무 메일 3",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 3번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "긴급",
+      "category": "행정·서류",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_004",
+    "sender": "OO기관4 <m4@example.com>",
+    "subject": "[안내 4] 교육 및 업무 메일 4",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 4번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "긴급",
+      "category": "학업·연구",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_005",
+    "sender": "OO기관5 <m5@example.com>",
+    "subject": "[안내 5] 교육 및 업무 메일 5",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 5번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "긴급",
+      "category": "일정·회의",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_006",
+    "sender": "OO기관6 <m6@example.com>",
+    "subject": "[안내 6] 교육 및 업무 메일 6",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 6번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "결제·정산",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_007",
+    "sender": "OO기관7 <m7@example.com>",
+    "subject": "[안내 7] 교육 및 업무 메일 7",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 7번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "일반",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_008",
+    "sender": "OO기관8 <m8@example.com>",
+    "subject": "[안내 8] 교육 및 업무 메일 8",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 8번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "광고·홍보",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_009",
+    "sender": "OO기관9 <m9@example.com>",
+    "subject": "[안내 9] 교육 및 업무 메일 9",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 9번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "강의·교육",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_010",
+    "sender": "OO기관10 <m10@example.com>",
+    "subject": "[안내 10] 교육 및 업무 메일 10",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 10번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "사업·계약",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_011",
+    "sender": "OO기관11 <m11@example.com>",
+    "subject": "[안내 11] 교육 및 업무 메일 11",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 11번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "행정·서류",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_012",
+    "sender": "OO기관12 <m12@example.com>",
+    "subject": "[안내 12] 교육 및 업무 메일 12",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 12번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "학업·연구",
+      "reply_required": true,
+      "has_deadline": true
+    }
+  },
+  {
+    "id": "sample_013",
+    "sender": "OO기관13 <m13@example.com>",
+    "subject": "[안내 13] 교육 및 업무 메일 13",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 13번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "일정·회의",
+      "reply_required": true,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_014",
+    "sender": "OO기관14 <m14@example.com>",
+    "subject": "[안내 14] 교육 및 업무 메일 14",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 14번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "결제·정산",
+      "reply_required": true,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_015",
+    "sender": "OO기관15 <m15@example.com>",
+    "subject": "[안내 15] 교육 및 업무 메일 15",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 15번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "중요",
+      "category": "일반",
+      "reply_required": true,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_016",
+    "sender": "OO기관16 <m16@example.com>",
+    "subject": "[안내 16] 교육 및 업무 메일 16",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 16번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "광고·홍보",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_017",
+    "sender": "OO기관17 <m17@example.com>",
+    "subject": "[안내 17] 교육 및 업무 메일 17",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 17번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "강의·교육",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_018",
+    "sender": "OO기관18 <m18@example.com>",
+    "subject": "[안내 18] 교육 및 업무 메일 18",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 18번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "사업·계약",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_019",
+    "sender": "OO기관19 <m19@example.com>",
+    "subject": "[안내 19] 교육 및 업무 메일 19",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 19번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "행정·서류",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_020",
+    "sender": "OO기관20 <m20@example.com>",
+    "subject": "[안내 20] 교육 및 업무 메일 20",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 20번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "학업·연구",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_021",
+    "sender": "OO기관21 <m21@example.com>",
+    "subject": "[안내 21] 교육 및 업무 메일 21",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 21번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "일정·회의",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_022",
+    "sender": "OO기관22 <m22@example.com>",
+    "subject": "[안내 22] 교육 및 업무 메일 22",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 22번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "결제·정산",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_023",
+    "sender": "OO기관23 <m23@example.com>",
+    "subject": "[안내 23] 교육 및 업무 메일 23",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 23번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "일반",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_024",
+    "sender": "OO기관24 <m24@example.com>",
+    "subject": "[안내 24] 교육 및 업무 메일 24",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 24번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "광고·홍보",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_025",
+    "sender": "OO기관25 <m25@example.com>",
+    "subject": "[안내 25] 교육 및 업무 메일 25",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 25번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "일반",
+      "category": "강의·교육",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_026",
+    "sender": "OO기관26 <m26@example.com>",
+    "subject": "[안내 26] 교육 및 업무 메일 26",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 26번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "낮음",
+      "category": "사업·계약",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_027",
+    "sender": "OO기관27 <m27@example.com>",
+    "subject": "[안내 27] 교육 및 업무 메일 27",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 27번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "낮음",
+      "category": "행정·서류",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_028",
+    "sender": "OO기관28 <m28@example.com>",
+    "subject": "[안내 28] 교육 및 업무 메일 28",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 28번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "낮음",
+      "category": "학업·연구",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_029",
+    "sender": "OO기관29 <m29@example.com>",
+    "subject": "[안내 29] 교육 및 업무 메일 29",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 29번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "낮음",
+      "category": "일정·회의",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  },
+  {
+    "id": "sample_030",
+    "sender": "OO기관30 <m30@example.com>",
+    "subject": "[안내 30] 교육 및 업무 메일 30",
+    "received_at": "2026-12-10T06:30:00+09:00",
+    "body": "샘플 메일 30번 본문입니다. 일정 및 요청사항을 확인해 주세요.",
+    "ground_truth": {
+      "priority": "낮음",
+      "category": "결제·정산",
+      "reply_required": false,
+      "has_deadline": false
+    }
+  }
+]
