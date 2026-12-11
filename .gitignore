@@ -1,0 +1,26 @@
+# 환경변수 및 비밀키/인증정보
+.env
+credentials.json
+token.json
+*.pem
+*.key
+
+# 가상환경 및 캐시
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 데이터베이스 및 로그/리포트
+*.db
+*.sqlite
+*.sqlite3
+logs/
+reports/*.html
+!reports/sample_report.html
+
+# OS 및 에디터 임시파일
+.DS_Store
+Thumbs.db
